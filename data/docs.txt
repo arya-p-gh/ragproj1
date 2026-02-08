@@ -1,0 +1,7 @@
+Replace this with your own documents.
+
+Sample text:
+
+Retrieval-Augmented Generation (RAG) combines information retrieval with language models to ground responses in external context. This project uses FAISS for vector search and Serper.dev for web search, and calls an OpenAI-compatible LLM to produce answers.
+
+Streamlit provides a quick UI for interaction.

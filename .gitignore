@@ -1,0 +1,16 @@
+# Python venv
+.venv/
+
+# Streamlit secrets (do NOT commit real keys)
+.streamlit/secrets.toml
+
+# FAISS index artifacts
+data/index.faiss
+data/chunks.json
+
+# Streamlit cache
+.streamlit/cache/
+__pycache__/
+
+# macOS metadata
+.DS_Store
